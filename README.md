@@ -88,4 +88,24 @@ Prim’s Algorithm is a greedy algorithm used to find the Minimum Spanning Tree 
 ### Conclusion
 
 Prim’s Algorithm efficiently connects all vertices with minimum total edge cost and without forming cycles. It is useful in network design, such as computer networks, roads, and communication systems. The adjacency-matrix implementation has a time complexity of O(V²).
+**#practical-10**
+**Summary:**
+Kruskal's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph. It selects edges with the minimum weight first while avoiding cycles until all vertices are connected.
+
+**Conclusion**
+Kruskal's Algorithm efficiently finds the minimum-cost spanning tree by selecting the smallest edges without forming cycles. It is useful in network design and optimization problems.
+**practical-11**
+Summary:
+Floyd-Warshall Algorithm is a dynamic programming algorithm used to find the shortest paths between all pairs of vertices in a weighted graph. It works with positive and negative edge weights but does not support negative weight cycles.
+Conclusion:
+Floyd-Warshall Algorithm efficiently finds the shortest distance between every pair of vertices in a graph. It is useful in network routing and shortest-path problems.
+**practical-12**
+Summary of Travelling Salesman Problem (TSP)
+The Travelling Salesman Problem is an optimization problem in which a salesman must visit every city exactly once and return to the starting city while minimizing the total travel distance or cost.
+
+Conclusion
+TSP aims to find the shortest possible route that visits all cities exactly once and returns to the starting point. It is widely used in transportation, logistics, and route optimization.
+
+
+
 
