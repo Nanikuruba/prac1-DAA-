@@ -49,7 +49,19 @@ Both iterative and recursive methods can calculate factorial correctly. The iter
 
 ### Conclusion
 
-The Knapsack algorithm helps in making the best selection under a given capacity constraint. It is widely used in resource allocation, budgeting, and optimization problems.
+The Knapsack algorithm helps in making the best selection under a given capacity constraint.
+It is widely used in resource allocation, budgeting, and optimization problems.
+
+**#Practical-6**
+#Implementation of chain matrix multiplication using dynamic programming.
+SUMMARY: Matrix Chain Multiplication uses Dynamic Programming to find the best order for multiplying matrices. 
+It stores the results of smaller problems to avoid repeated calculations. 
+
+
+CONCLUSION: The algorithm finds the minimum number of scalar multiplications efficiently.
+Its time complexity is O(n³) and space complexity is O(n²).
+
+
 # PRAC-7
 ### Summary
 
